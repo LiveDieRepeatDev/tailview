@@ -1,0 +1,14 @@
+pkgbase = tailview
+	pkgdesc = List Tailscale devices and connection status on the local tailnet
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/calebwarta-dev/tailview
+	arch = x86_64
+	arch = aarch64
+	license = MIT
+	makedepends = cargo
+	depends = tailscale
+	optdepends = tailscale: query the local tailscaled daemon
+	options = !lto
+
+pkgname = tailview
