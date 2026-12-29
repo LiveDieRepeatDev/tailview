@@ -1,0 +1,6 @@
+/target
+/pkg
+/.makepkg
+*.pkg.tar.*
+*.pkg.tar
+Cargo.lock.bak

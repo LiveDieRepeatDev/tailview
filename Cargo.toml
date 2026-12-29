@@ -1,0 +1,24 @@
+[package]
+name = "tailview"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "List Tailscale devices and connection status on the local tailnet"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/calebwarta-dev/tailview"
+keywords = ["tailscale", "cli", "network"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+clap = { version = "4.5", features = ["derive"] }
+owo-colors = "4.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

@@ -1,0 +1,164 @@
+{
+  "Version": "1.82.0-t123456789-gabcdef123",
+  "TUN": true,
+  "BackendState": "Running",
+  "HaveNodeKey": true,
+  "AuthURL": "",
+  "TailscaleIPs": [
+    "100.64.0.10",
+    "fd7a:115c:a1e0::10"
+  ],
+  "Self": {
+    "ID": "nLaptopSelf01",
+    "PublicKey": "nodekey:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "HostName": "cachy-laptop",
+    "DNSName": "cachy-laptop.example-test.ts.net.",
+    "OS": "linux",
+    "UserID": 1001,
+    "TailscaleIPs": [
+      "100.64.0.10",
+      "fd7a:115c:a1e0::10"
+    ],
+    "Addrs": [
+      "192.168.1.10:41641"
+    ],
+    "CurAddr": "",
+    "Relay": "fra",
+    "PeerRelay": "",
+    "RxBytes": 0,
+    "TxBytes": 0,
+    "Created": "2026-01-15T10:00:00.000000000Z",
+    "LastWrite": "0001-01-01T00:00:00Z",
+    "LastSeen": "0001-01-01T00:00:00Z",
+    "LastHandshake": "0001-01-01T00:00:00Z",
+    "Online": true,
+    "ExitNode": false,
+    "ExitNodeOption": false,
+    "Active": false,
+    "InNetworkMap": true,
+    "InMagicSock": false,
+    "InEngine": false
+  },
+  "Health": [],
+  "MagicDNSSuffix": "example-test.ts.net",
+  "CurrentTailnet": {
+    "Name": "user@example.com",
+    "MagicDNSSuffix": "example-test.ts.net",
+    "MagicDNSEnabled": true
+  },
+  "Peer": {
+    "nodekey:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb": {
+      "ID": "nHomeNas0001",
+      "PublicKey": "nodekey:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "HostName": "home-nas",
+      "DNSName": "home-nas.example-test.ts.net.",
+      "OS": "linux",
+      "UserID": 1001,
+      "TailscaleIPs": [
+        "100.64.0.20",
+        "fd7a:115c:a1e0::20"
+      ],
+      "Addrs": [
+        "192.168.1.20:41641"
+      ],
+      "CurAddr": "192.168.1.20:41641",
+      "Relay": "fra",
+      "PeerRelay": "",
+      "RxBytes": 2048,
+      "TxBytes": 4096,
+      "Created": "2026-02-01T08:00:00Z",
+      "LastWrite": "2026-12-29T01:50:00Z",
+      "LastSeen": "0001-01-01T00:00:00Z",
+      "LastHandshake": "2026-12-29T01:49:12Z",
+      "Online": true,
+      "ExitNode": false,
+      "ExitNodeOption": true,
+      "Active": true,
+      "InNetworkMap": true,
+      "InMagicSock": true,
+      "InEngine": true
+    },
+    "nodekey:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc": {
+      "ID": "nPixelPhone1",
+      "PublicKey": "nodekey:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "HostName": "pixel-phone",
+      "DNSName": "pixel-phone.example-test.ts.net.",
+      "OS": "android",
+      "UserID": 1001,
+      "TailscaleIPs": [
+        "100.64.0.30",
+        "fd7a:115c:a1e0::30"
+      ],
+      "CurAddr": "",
+      "Relay": "fra",
+      "PeerRelay": "",
+      "RxBytes": 0,
+      "TxBytes": 0,
+      "Created": "2026-03-10T12:00:00Z",
+      "LastWrite": "0001-01-01T00:00:00Z",
+      "LastSeen": "2026-12-28T22:14:03.123456789Z",
+      "LastHandshake": "0001-01-01T00:00:00Z",
+      "Online": false,
+      "ExitNode": false,
+      "ExitNodeOption": false,
+      "Active": false
+    },
+    "nodekey:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd": {
+      "ID": "nExitVps0001",
+      "PublicKey": "nodekey:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "HostName": "exit-vps",
+      "DNSName": "exit-vps.example-test.ts.net.",
+      "OS": "linux",
+      "UserID": 1001,
+      "TailscaleIPs": [
+        "100.64.0.40",
+        "fd7a:115c:a1e0::40"
+      ],
+      "CurAddr": "",
+      "Relay": "fra",
+      "PeerRelay": "",
+      "RxBytes": 9000,
+      "TxBytes": 12000,
+      "Created": "2026-04-20T09:30:00Z",
+      "LastWrite": "2026-12-29T01:51:00Z",
+      "LastSeen": "0001-01-01T00:00:00Z",
+      "LastHandshake": "2026-12-29T01:50:44Z",
+      "Online": true,
+      "ExitNode": true,
+      "ExitNodeOption": true,
+      "Active": true
+    },
+    "nodekey:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee": {
+      "ID": "nOfficePc001",
+      "PublicKey": "nodekey:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "HostName": "office-pc",
+      "DNSName": "office-pc.example-test.ts.net.",
+      "OS": "windows",
+      "UserID": 1001,
+      "TailscaleIPs": [
+        "100.64.0.50",
+        "fd7a:115c:a1e0::50"
+      ],
+      "CurAddr": "",
+      "Relay": "nyc",
+      "PeerRelay": "100.64.0.20:41641:1",
+      "RxBytes": 128,
+      "TxBytes": 256,
+      "Created": "2026-05-05T16:45:00Z",
+      "LastWrite": "2026-12-29T01:40:00Z",
+      "LastSeen": "0001-01-01T00:00:00Z",
+      "LastHandshake": "2026-12-29T01:39:50Z",
+      "Online": true,
+      "ExitNode": false,
+      "ExitNodeOption": false,
+      "Active": true
+    }
+  },
+  "User": {
+    "1001": {
+      "ID": 1001,
+      "LoginName": "user@example.com",
+      "DisplayName": "Example User"
+    }
+  }
+}
